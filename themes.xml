@@ -1,0 +1,6 @@
+<style name="Theme.Feedback" parent="Theme.Material3.Daynight.Dialog">
+
+<item name="android:windowNoTitle">true</item>
+<item name="android:windowActionBar">false</item>
+
+</style>
